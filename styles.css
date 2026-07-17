@@ -1,0 +1,260 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0f172a;
+    padding:20px;
+}
+
+.menu{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.menu h2{
+    color:white;
+}
+
+.menu ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:#a31affd8;
+}
+
+#hero{
+
+height:80vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+#hero h1{
+
+font-size:50px;
+
+margin-bottom:20px;
+
+animation:aparecer 1s ease;
+
+}
+
+#hero p{
+
+max-width:600px;
+
+margin-bottom:30px;
+
+}
+
+.boton{
+
+background:#a61df5;
+
+color:white;
+
+padding:15px 30px;
+
+text-decoration:none;
+
+border-radius:8px;
+
+}
+
+.boton:hover{
+
+background:#7e1bf0;
+
+}
+
+section{
+
+padding:70px 40px;
+
+}
+
+section h2{
+
+text-align:center;
+
+margin-bottom:30px;
+
+}
+
+.grid-proyectos{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:25px;
+
+}
+
+.tarjeta{
+
+background:white;
+
+padding:25px;
+
+border-radius:10px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:space-between;
+
+align-items:center;
+
+box-shadow:0px 5px 10px rgba(49, 1, 1, 0.15);
+
+transition:.4s;
+
+}
+
+.tarjeta:hover{
+
+transform:scale(1.05);
+
+box-shadow:0px 10px 20px rgba(0,0,0,.35);
+
+}
+
+.tarjeta button{
+
+margin-top:20px;
+
+padding:10px 20px;
+
+cursor:pointer;
+
+}
+
+#contacto{
+
+text-align:center;
+
+}
+
+footer{
+
+background:#0f172a;
+
+color:white;
+
+padding:30px;
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+}
+
+.redes{
+
+display:flex;
+
+gap:20px;
+
+}
+
+.redes a{
+
+color:white;
+
+text-decoration:none;
+
+}
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@media (max-width:768px){
+
+body{
+
+background:#e2e8f0;
+
+}
+
+.menu{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.menu ul{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.grid-proyectos{
+
+grid-template-columns:1fr;
+
+}
+
+footer{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+}
